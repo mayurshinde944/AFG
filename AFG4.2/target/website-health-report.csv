@@ -1,0 +1,475 @@
+Status,Category,URL,Source Page,Load Time(ms),Latency(ms),Message
+PASS,General,-,-,-1,-1,SSL not applicable : Website is using HTTP
+PASS,General,-,-,-1,-1,Page loaded (SLOW)
+  URL       : https://accomplish.staging-smartonline.com.au/
+  Load time : 9701 ms
+  Latency   : 1017 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 38
+  External links found : 1
+  External links:
+    - https://www.afgonline.com.au/
+PASS,General,-,-,-1,-1,Dropdown skipped (dynamic)
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au//home-loans/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/buying-a-home/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/becoming-a-first-home-buyer/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/buying-off-the-plan/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/refinancing-your-home-loan/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/investing-in-property/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/different-loan-types/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/typical-loan-features/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/finance-for-my-business/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/finance-for-my-business/#what-type-of-business-are-you
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/asset-equipment-finance/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/invoice-finance/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/working-capital-finance/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/term-loans/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/self-managed-super-fund-loan/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/unsecured-business-loans/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/calculators/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/why-use-a-broker-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/first-home-buyers-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/looking-to-refinance-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/investing-in-property-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/business-finance-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/explaining-the-loan-process/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/checklist-of-loan-documents/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/blog/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/about/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/contact/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au//home-loans/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/buying-a-home/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/becoming-a-first-home-buyer/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/buying-off-the-plan/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/refinancing-your-home-loan/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/investing-in-property/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/different-loan-types/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/typical-loan-features/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/finance-for-my-business/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/finance-for-my-business/#what-type-of-business-are-you
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/asset-equipment-finance/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/invoice-finance/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/working-capital-finance/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/term-loans/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/self-managed-super-fund-loan/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/unsecured-business-loans/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/calculators/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/why-use-a-broker-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/first-home-buyers-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/looking-to-refinance-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/investing-in-property-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/business-finance-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/explaining-the-loan-process/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/checklist-of-loan-documents/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/blog/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/about/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/contact/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au//home-loans/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/buying-a-home/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/becoming-a-first-home-buyer/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/buying-off-the-plan/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/refinancing-your-home-loan/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/investing-in-property/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/different-loan-types/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/typical-loan-features/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/finance-for-my-business/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/finance-for-my-business/#what-type-of-business-are-you
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/asset-equipment-finance/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/invoice-finance/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/working-capital-finance/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/term-loans/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/self-managed-super-fund-loan/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/unsecured-business-loans/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/calculators/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/why-use-a-broker-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/first-home-buyers-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/looking-to-refinance-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/investing-in-property-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/business-finance-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/explaining-the-loan-process/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/checklist-of-loan-documents/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/blog/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/about/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/contact/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au//home-loans/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/buying-a-home/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/becoming-a-first-home-buyer/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/buying-off-the-plan/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/refinancing-your-home-loan/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/investing-in-property/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/different-loan-types/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/typical-loan-features/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/finance-for-my-business/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/finance-for-my-business/#what-type-of-business-are-you
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/asset-equipment-finance/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/invoice-finance/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/working-capital-finance/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/term-loans/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/self-managed-super-fund-loan/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/business-loans/unsecured-business-loans/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/calculators/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/why-use-a-broker-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/first-home-buyers-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/looking-to-refinance-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/investing-in-property-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/business-finance-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/explaining-the-loan-process/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/checklist-of-loan-documents/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/blog/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/about/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/contact/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/buying-a-home/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/becoming-a-first-home-buyer/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/buying-off-the-plan/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/refinancing-your-home-loan/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/investing-in-property/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/buying-a-home/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/becoming-a-first-home-buyer/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/buying-off-the-plan/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/refinancing-your-home-loan/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/home-loans/investing-in-property/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/first-home-buyers-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/why-use-a-broker-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/looking-to-refinance-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/investing-in-property-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/business-finance-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/first-home-buyers-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/why-use-a-broker-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/looking-to-refinance-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/investing-in-property-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/guides/business-finance-guide/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/calculators/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/calculators/borrowing-power-calculator/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/calculators/loan-comparison-calculator/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/calculators/stamp-duty-calculator/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/calculators/loan-repayment-calculator/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/calculators/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/calculators/borrowing-power-calculator/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/calculators/loan-comparison-calculator/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/calculators/stamp-duty-calculator/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/calculators/loan-repayment-calculator/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/blog/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/about/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/contact/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/complaints/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/blog/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/about/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/contact/
+PASS,General,-,-,-1,-1,Navbar link : https://accomplish.staging-smartonline.com.au/complaints/
+PASS,General,-,-,-1,-1,Footer link OK : https://accomplish.staging-smartonline.com.au/home-loans/buying-a-home/
+PASS,General,-,-,-1,-1,Footer link OK : https://accomplish.staging-smartonline.com.au/home-loans/becoming-a-first-home-buyer/
+PASS,General,-,-,-1,-1,Footer link OK : https://accomplish.staging-smartonline.com.au/home-loans/buying-off-the-plan/
+PASS,General,-,-,-1,-1,Footer link OK : https://accomplish.staging-smartonline.com.au/home-loans/refinancing-your-home-loan/
+PASS,General,-,-,-1,-1,Footer link OK : https://accomplish.staging-smartonline.com.au/home-loans/investing-in-property/
+PASS,General,-,-,-1,-1,Footer link OK : https://accomplish.staging-smartonline.com.au/guides/first-home-buyers-guide/
+PASS,General,-,-,-1,-1,Footer link OK : https://accomplish.staging-smartonline.com.au/guides/why-use-a-broker-guide/
+PASS,General,-,-,-1,-1,Footer link OK : https://accomplish.staging-smartonline.com.au/guides/looking-to-refinance-guide/
+PASS,General,-,-,-1,-1,Footer link OK : https://accomplish.staging-smartonline.com.au/guides/investing-in-property-guide/
+PASS,General,-,-,-1,-1,Footer link OK : https://accomplish.staging-smartonline.com.au/guides/business-finance-guide/
+PASS,General,-,-,-1,-1,Footer link OK : https://accomplish.staging-smartonline.com.au/calculators/
+PASS,General,-,-,-1,-1,Footer link OK : https://accomplish.staging-smartonline.com.au/calculators/borrowing-power-calculator/
+PASS,General,-,-,-1,-1,Footer link OK : https://accomplish.staging-smartonline.com.au/calculators/loan-comparison-calculator/
+PASS,General,-,-,-1,-1,Footer link OK : https://accomplish.staging-smartonline.com.au/calculators/stamp-duty-calculator/
+PASS,General,-,-,-1,-1,Footer link OK : https://accomplish.staging-smartonline.com.au/calculators/loan-repayment-calculator/
+PASS,General,-,-,-1,-1,Footer link OK : https://accomplish.staging-smartonline.com.au/blog/
+PASS,General,-,-,-1,-1,Footer link OK : https://accomplish.staging-smartonline.com.au/about/
+PASS,General,-,-,-1,-1,Footer link OK : https://accomplish.staging-smartonline.com.au/contact/
+PASS,General,-,-,-1,-1,Footer link OK : https://accomplish.staging-smartonline.com.au/complaints/
+PASS,General,-,-,-1,-1,Footer link OK : https://accomplish.staging-smartonline.com.au/terms-conditions/
+PASS,General,-,-,-1,-1,Footer link OK : https://accomplish.staging-smartonline.com.au/privacy-policy/
+PASS,General,-,-,-1,-1,Footer link OK : https://www.afgonline.com.au/
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/calculators
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au//home-loans
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/home-loans/buying-a-home
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/home-loans/becoming-a-first-home-buyer
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/home-loans/buying-off-the-plan
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/home-loans/refinancing-your-home-loan
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/home-loans/investing-in-property
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/different-loan-types
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/typical-loan-features
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/business-loans
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/business-loans/finance-for-my-business
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/business-loans/finance-for-my-business
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/business-loans/asset-equipment-finance
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/business-loans/invoice-finance
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/business-loans/working-capital-finance
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/business-loans/term-loans
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/business-loans/self-managed-super-fund-loan
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/business-loans/unsecured-business-loans
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/calculators
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/guides
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/guides
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/guides/why-use-a-broker-guide
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/guides/first-home-buyers-guide
+PASS,General,-,-,-1,-1,Internal link OK (FAST) : https://accomplish.staging-smartonline.com.au/guides/looking-to-refinance-guide
+PASS,General,-,-,-1,-1,Page loaded
+  URL       : https://accomplish.staging-smartonline.com.au/
+  Load time : 1758 ms
+  Latency   : 1199 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded (SLOW)
+  URL       : https://accomplish.staging-smartonline.com.au/home-loans/
+  Load time : 4136 ms
+  Latency   : 1120 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 17
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded
+  URL       : https://accomplish.staging-smartonline.com.au/home-loans/buying-a-home/
+  Load time : 2990 ms
+  Latency   : 1225 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded
+  URL       : https://accomplish.staging-smartonline.com.au/home-loans/becoming-a-first-home-buyer/
+  Load time : 3409 ms
+  Latency   : 1223 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 4
+  External links:
+    - https://masterv3.staging-smartonline.com.au/different-loan-types/
+    - https://masterv3.staging-smartonline.com.au/typical-loan-features/
+    - https://masterv3.staging-smartonline.com.au/calculators/loan-repayment-calculator/
+    - https://masterv3.staging-smartonline.com.au/calculators/stamp-duty-calculator/
+PASS,General,-,-,-1,-1,Page loaded (SLOW)
+  URL       : https://accomplish.staging-smartonline.com.au/home-loans/buying-off-the-plan/
+  Load time : 4081 ms
+  Latency   : 1327 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded (SLOW)
+  URL       : https://accomplish.staging-smartonline.com.au/home-loans/refinancing-your-home-loan/
+  Load time : 4887 ms
+  Latency   : 1534 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 4
+  External links:
+    - https://masterv3.staging-smartonline.com.au/calculators/borrowing-power-calculator/
+    - https://masterv3.staging-smartonline.com.au/different-loan-types/
+    - https://masterv3.staging-smartonline.com.au/typical-loan-features/
+    - https://masterv3.staging-smartonline.com.au/calculators/mortgage-switching-calculator/
+PASS,General,-,-,-1,-1,Page loaded
+  URL       : https://accomplish.staging-smartonline.com.au/home-loans/investing-in-property/
+  Load time : 3941 ms
+  Latency   : 1022 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded (SLOW)
+  URL       : https://accomplish.staging-smartonline.com.au/different-loan-types/
+  Load time : 5031 ms
+  Latency   : 1529 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded (SLOW)
+  URL       : https://accomplish.staging-smartonline.com.au/typical-loan-features/
+  Load time : 4470 ms
+  Latency   : 1531 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 1
+  External links:
+    - https://masterv3.staging-smartonline.com.au/contact/
+PASS,General,-,-,-1,-1,Page loaded
+  URL       : https://accomplish.staging-smartonline.com.au/business-loans/
+  Load time : 3989 ms
+  Latency   : 1532 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded
+  URL       : https://accomplish.staging-smartonline.com.au/business-loans/finance-for-my-business/
+  Load time : 2350 ms
+  Latency   : 1123 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded (SLOW)
+  URL       : https://accomplish.staging-smartonline.com.au/business-loans/asset-equipment-finance/
+  Load time : 4388 ms
+  Latency   : 1120 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded (SLOW)
+  URL       : https://accomplish.staging-smartonline.com.au/business-loans/invoice-finance/
+  Load time : 4919 ms
+  Latency   : 2147 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded
+  URL       : https://accomplish.staging-smartonline.com.au/business-loans/working-capital-finance/
+  Load time : 2672 ms
+  Latency   : 1223 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 1
+  External links:
+    - https://marketingcdn.afgonline.com.au/website-assets/Smartonline/Your%20Guide%20to%20Working%20Capital.pdf
+PASS,General,-,-,-1,-1,Page loaded
+  URL       : https://accomplish.staging-smartonline.com.au/business-loans/term-loans/
+  Load time : 2808 ms
+  Latency   : 1120 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded (SLOW)
+  URL       : https://accomplish.staging-smartonline.com.au/business-loans/self-managed-super-fund-loan/
+  Load time : 4387 ms
+  Latency   : 1532 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded
+  URL       : https://accomplish.staging-smartonline.com.au/business-loans/unsecured-business-loans/
+  Load time : 2645 ms
+  Latency   : 1009 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded (SLOW)
+  URL       : https://accomplish.staging-smartonline.com.au/calculators/
+  Load time : 4024 ms
+  Latency   : 1223 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 35
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded (SLOW)
+  URL       : https://accomplish.staging-smartonline.com.au/guides/
+  Load time : 4150 ms
+  Latency   : 1635 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded (SLOW)
+  URL       : https://accomplish.staging-smartonline.com.au/guides/why-use-a-broker-guide/
+  Load time : 4367 ms
+  Latency   : 1121 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded
+  URL       : https://accomplish.staging-smartonline.com.au/guides/first-home-buyers-guide/
+  Load time : 3209 ms
+  Latency   : 1508 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded
+  URL       : https://accomplish.staging-smartonline.com.au/guides/looking-to-refinance-guide/
+  Load time : 2315 ms
+  Latency   : 1122 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded
+  URL       : https://accomplish.staging-smartonline.com.au/guides/investing-in-property-guide/
+  Load time : 3896 ms
+  Latency   : 1325 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded
+  URL       : https://accomplish.staging-smartonline.com.au/guides/business-finance-guide/
+  Load time : 2333 ms
+  Latency   : 1028 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded (SLOW)
+  URL       : https://accomplish.staging-smartonline.com.au/explaining-the-loan-process/
+  Load time : 5984 ms
+  Latency   : 1326 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded
+  URL       : https://accomplish.staging-smartonline.com.au/checklist-of-loan-documents/
+  Load time : 3133 ms
+  Latency   : 1225 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 1
+  External links:
+    - https://masterv3.staging-smartonline.com.au/contact/
+PASS,General,-,-,-1,-1,Page loaded (SLOW)
+  URL       : https://accomplish.staging-smartonline.com.au/blog/
+  Load time : 8202 ms
+  Latency   : 1632 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 40
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded (SLOW)
+  URL       : https://accomplish.staging-smartonline.com.au/about/
+  Load time : 5238 ms
+  Latency   : 1636 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded (SLOW)
+  URL       : https://accomplish.staging-smartonline.com.au/contact/
+  Load time : 4821 ms
+  Latency   : 1531 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded (SLOW)
+  URL       : https://accomplish.staging-smartonline.com.au/calculators/borrowing-power-calculator/
+  Load time : 4786 ms
+  Latency   : 1120 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded (SLOW)
+  URL       : https://accomplish.staging-smartonline.com.au/calculators/loan-comparison-calculator/
+  Load time : 6663 ms
+  Latency   : 2455 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded (SLOW)
+  URL       : https://accomplish.staging-smartonline.com.au/calculators/stamp-duty-calculator/
+  Load time : 5604 ms
+  Latency   : 1082 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded (SLOW)
+  URL       : https://accomplish.staging-smartonline.com.au/calculators/loan-repayment-calculator/
+  Load time : 5161 ms
+  Latency   : 1531 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 0
+PASS,General,-,-,-1,-1,Page loaded
+  URL       : https://accomplish.staging-smartonline.com.au/complaints/
+  Load time : 2426 ms
+  Latency   : 1412 ms
+PASS,General,-,-,-1,-1,Page link scope
+  Internal links found : 15
+  External links found : 1
+  External links:
+    - http://www.afca.org.au/
